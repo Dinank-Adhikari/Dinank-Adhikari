@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey! 👋
 
-<!--
-**Dinank-Adhikari/Dinank-Adhikari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Dinank, a Computer Science Engineer and aspiring data analyst from Siliguri, India.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I like turning messy data into clear, useful insights.
+- I'm currently improving my skills in data analysis, SQL and Power BI.
+- I like Software, Music and Gaming.
+
+## Skills
+
+- 👨‍💻 Python, C, Operating Systems, pandas
+- 🗄️ SQL Server, DBMS
+- 📊 Power BI, MS Excel
+- ⚙️ .NET Framework, REST APIs, Swagger, ERP systems
+- 🤝 Teamwork and clear communication
+- and always learning more
+
+## Projects
+
+- 🛍️ [Customer Shopping Behavior Analysis](https://github.com/Dinank-Adhikari/customer_behavior_analysis): Python, SQL Server, Power BI
+- 🚚 Supply chain and inventory analysis (in progress)
+
+## Certifications
+
+- 🎓 [IBM SkillsBuild: Data Fundamentals](https://www.credly.com/badges/e669e8ba-581e-47be-bc2b-755e3930bfdb/public_url)
+
+## Contact
+
+- Email: adhakri86@gmail.com
