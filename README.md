@@ -1,4 +1,4 @@
-# Hey! 👋
+# Hey!👋
 
 I'm Dinank, a Computer Science Engineer and aspiring data analyst from Siliguri, India.
 
